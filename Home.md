@@ -15,7 +15,8 @@ Some data in this repository is here for historical purposes, and is not used by
 ## Folder Format
 Files sorted by region or subregion and then by system
 File path is
-     <(sub)region code>/<system>/<(sub)region code>.<route>.wpt
+
+      <(sub)region code>/<system>/<(sub)region code>.<route>.wpt
 
 ## Who manages which region
 Bold regions are free, italics being who used to maintain them
