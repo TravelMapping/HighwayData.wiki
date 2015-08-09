@@ -100,6 +100,8 @@ I then made my edits.  In this case, I added a line to
 `hwy_data/MA/usai/ma.i091.wpt`, but in many cases, you will be editing, creating,
 or deleting several files in your branch.
 
+(To Do: instructions here or a link to instructions elsewhere on how to run the site update program locally to make sure things still seem to work before committing anything.)
+
 Before I proceed, I make sure I'm still "in" my branch with the "`git branch`" command.  It shows:
 
     * jteresco-i91-ma2-concurrency-fix
