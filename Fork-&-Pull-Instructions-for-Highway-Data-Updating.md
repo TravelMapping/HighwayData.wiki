@@ -1,3 +1,5 @@
+**NOTE: THIS IS A FIRST DRAFT OF THESE INSTRUCTIONS!  PLEASE SEND ALONG SUGGESTIONS AND CORRECTIONS!**
+
 Here is the procedure to use the fork/pull method to contribute an
 update to the Travel Mapping highway data.
 
@@ -98,8 +100,7 @@ I then made my edits.  In this case, I added a line to
 `hwy_data/MA/usai/ma.i091.wpt`, but in many cases, you will be editing, creating,
 or deleting several files in your branch.
 
-Before I proceed, I make sure I'm still "in" my branch with the "git
-branch" command.  It shows:
+Before I proceed, I make sure I'm still "in" my branch with the "`git branch`" command.  It shows:
 
     * jteresco-i91-ma2-concurrency-fix
       master
