@@ -2,6 +2,8 @@ Welcome to the HighwayData wiki!
 
 This repository contains the TravelMapping project's highway data.
 
+See also: [[Fork-&-Pull-Instructions-for-Highway-Data-Updating]]
+
 # Data Organization
 
 ## Archival Data
