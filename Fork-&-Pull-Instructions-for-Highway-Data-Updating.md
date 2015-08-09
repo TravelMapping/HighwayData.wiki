@@ -155,4 +155,4 @@ repository, which can then be merged in or discussed further if
 necessary.
 
 Finally, someone with write permissions to the master repository can
-merge the pull request, and your changes are now in.
+merge the pull request, and your changes are now in.  Once that's all done, the branch can be deleted.
