@@ -153,7 +153,7 @@ the pull request.
 
 This creates a pull request on the `TravelMapping/HighwayData`
 repository, which can then be merged in or discussed further if
-necessary.
+necessary.  (Further changes can then be made to be incorporated into the branch and pull request -- details of how this is accomplished need to be investigated).
 
 Finally, someone with write permissions to the master repository can
 merge the pull request, and your changes are now in.  Once that's all done, the branch can be deleted.
