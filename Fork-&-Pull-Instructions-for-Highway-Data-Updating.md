@@ -78,6 +78,7 @@ https://help.github.com/articles/syncing-a-fork/
     git checkout master
     git merge upstream/master
 
+I was able to bring in changes from the origin to the master of my fork by following the instruction in the first answer at http://stackoverflow.com/questions/20984802/how-can-i-keep-my-fork-in-sync-without-adding-a-separate-remote/27599083#27599083
 
 I will use my fork to fix a reported error in the data, which I also
 added to GitHub as an "Issue" on the `HighwayData` repository:
