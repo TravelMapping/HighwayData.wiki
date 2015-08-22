@@ -32,7 +32,7 @@ Bold regions are free, italics being who used to maintain them
 * CT Connecticut - Eric (yakra)
 * **DC** District of Columbia - _Tim_
 * **DE** Delaware - _Tim (admin)_ 
-* FL Floria - James (rickmastfan67) 
+* FL Florida - James (rickmastfan67) 
 * GA Georgia - James (rickmastfan67) 
 * HI Hawaii - Oscar 
 * IA Iowa - Jeff (jeffm) 
