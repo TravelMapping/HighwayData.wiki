@@ -71,7 +71,7 @@ Bold regions are free, italics being who used to maintain them
 * **UT** - _Si_ Nick?
 * VA Virginia - Dave
 * VI Virgin Islands - Si
-* VT Vermont - Eric (yakra) 
+* VT Vermont - Eric (yakra) Adam (froggie) 
 * WA Washington - Dave 
 * WI Wisconsin - Jeff (jeffm) 
 * WV West Virginia - James
@@ -84,11 +84,11 @@ Bold regions are free, italics being who used to maintain them
 * NB New Brunswick - Eric (yakra) 
 * NL Newfoundland and Labrador - Eric
 * NS Nova Scotia - Eric 
-* NT Northwest Territory - Oscar 
-* **NU** Nuavuat - not needed?
+* NT Northwest Territories - Oscar 
+* NU Nunavut - not needed, no highways
 * ON Ontario - James (rickmastfan67) 
 * PE Prince Edward Island - Eric 
-* **QC** Quebec - _Tim_
+* QC Quebec - _Tim_ Oscar
 * SK Saskatchewan - Oscar 
 * YK Yukon - Oscar 
 
