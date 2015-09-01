@@ -36,7 +36,7 @@ Bold regions are free, italics being who used to maintain them
 * AK Alaska - Oscar 
 * AL Alabama - Adam 
 * AR Arkansas - Eric 
-* **AZ** Arizona - _Si_ 
+* AZ Arizona - _Si_ Nick
 * CA California - Oscar 
 * CO Colorado - Si 
 * CT Connecticut - Eric (yakra)
@@ -66,7 +66,7 @@ Bold regions are free, italics being who used to maintain them
 * NH New Hampshire - Eric (yakra) 
 * **NJ** New Jersey - _Tim (admin)_
 * NM New Mexico - Jim 
-* **NV** Nevada - _Si_
+* NV Nevada - _Si_ Nick
 * NY New York - Jim 
 * OH Ohio - Dave (dfilpus) 
 * OK Oklahoma - Eric 
@@ -78,7 +78,7 @@ Bold regions are free, italics being who used to maintain them
 * SD South Dakota - Jeff (jeffm) 
 * TN Tennessee - James (rickmastfan67) 
 * TX Texas - Eric 
-* **UT** - _Si_ Nick?
+* UT - _Si_ Nick
 * VA Virginia - Dave
 * VI Virgin Islands - Si
 * VT Vermont - Eric (yakra) Adam (froggie) 
