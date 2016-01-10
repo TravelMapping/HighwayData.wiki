@@ -8,7 +8,7 @@ From [HighwayData](https://github.com/TravelMapping/HighwayData), select the hwy
 
 The [hwy_data folder](https://github.com/TravelMapping/HighwayData/tree/master/hwy_data) contains folders for each TM region. Select the region that includes the highway you wish to edit. If you generally only edit highways in one region, save the region's folder as a bookmark in your browser.
 
-In the regional folder, you'll see all of the systems that have been developed in that region. Make sure that the drop-down menu above the list says **Branch:master**. Select a file from the list. The code will appear in a box. Directly above the box on the right is a pencil image. Click the pencil, and the code becomes editable.
+In the regional folder ([AB](https://github.com/TravelMapping/HighwayData/tree/master/hwy_data/AB) for example), you'll see all of the systems that have been developed in that region. Select the system that includes the highway you wish to edit (such as [canab](https://github.com/TravelMapping/HighwayData/tree/master/hwy_data/AB/canab)). Make sure that the drop-down menu above the list says **Branch:master**. Select a file from the list. The code will appear in a box. Directly above the box on the right is a pencil image. Click the pencil, and the code becomes editable.
 
 If the edit is minor, such as changing the name of a waypoint, you will probably find it easiest to simply edit the relevant line of code in the web app. However, if you are moving waypoints or shaping points, or inserting new ones, it is much easier to use the [CHM waypoints editor](http://cmap.m-plex.com/tools/wpteditv3/wptedit.html).
 
