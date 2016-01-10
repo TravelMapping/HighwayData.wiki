@@ -12,11 +12,11 @@ In the regional folder ([AB](https://github.com/TravelMapping/HighwayData/tree/m
 
 If the edit is minor, such as changing the name of a waypoint, you will probably find it easiest to simply edit the relevant line of code in the web app. However, if you are moving waypoints or shaping points, or inserting new ones, it is much easier to use the [CHM waypoints editor](http://cmap.m-plex.com/tools/wpteditv3/wptedit.html).
 
-(link to "how to use the waypoints editor" will go here)
+_(link to "how to use the waypoints editor" will go here)_
 
 Please note that if a waypoint is in use, you must maintain it as a deprecated label. Insert the new waypoint name on the line in front of it, and place a + directly ahead of the old name (no space).
 
-(link to "how to determine if a waypoint is in use" will go here)
+_(link to "how to determine if a waypoint is in use" will go here)_
 
 Once you're finished making changes to the file, it's time to create a pull request. Click the green **Propose file change** button below the edit box.
 
@@ -26,4 +26,4 @@ Below these drop-down menus, you will see two copies of the file you just edited
 
 If everything looks right, hit the green **Create pull request** button. Name the pull request (or use the default if it's not ambiguous) and, optionally, add a comment. Hit **Create pull request** again and the pull request will be added. If the administrator approves it, your edited file(s) will be merged with the master.
 
-(link to "when and how to add a line to the Updates list" will go here)
+_(link to "when and how to add a line to the Updates list" will go here)_
