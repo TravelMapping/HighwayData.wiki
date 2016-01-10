@@ -1,4 +1,4 @@
-Note: images will be added later...alterations and clarifications are welcome :) -mapcat
+_Note: images will be added later...alterations and clarifications are welcome :) -mapcat_
 
 To edit a .wpt file using the GitHub web app, first navigate to the folder containing the file you wish to update.
 
