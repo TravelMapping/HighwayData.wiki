@@ -68,7 +68,7 @@ Bold regions are free, italics being who used to maintain them
 * NM New Mexico - Jim 
 * NV Nevada - _Si_ Nick
 * NY New York - Jim 
-* OH Ohio - Dave (dfilpus) 
+* OH Ohio - mapcat
 * OK Oklahoma - Eric 
 * **OR** Oregon - _Si_ Bickendan
 * **PA** Pennsylvania - _Tim (admin)_
