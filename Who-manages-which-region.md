@@ -1,5 +1,3 @@
-## Who manages which region
-
 Note: **Bold** regions are free, _italics_ being who used to maintain them
 
 * [[USA|Who-manages-which-region#usa]]
