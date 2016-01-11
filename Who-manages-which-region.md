@@ -2,6 +2,8 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 
 * [[USA|Who-manages-which-region#usa]]
 * [[Canada|Who-manages-which-region#canada]]
+* [[France|Who-manages-which-region#france]]
+* [[United Kingdom|Who-manages-which-region#united-kingdom]]
 * [[Elsewhere|Who-manages-which-region#elsewhere]]
 
 ###USA
@@ -74,6 +76,29 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 * SK Saskatchewan - Oscar 
 * YK Yukon - Oscar 
 
+###France
+* FRA France - Si
+* FRH Corsica - Si
+* GLP Guadaloupe - Si
+* GUF French Guiana - Si
+* GUY Guyana - Si
+* MAF Saint Martin - Si
+* MTQ Martinique - Si
+* MYT Mayotte - Si
+* NCL New Caledonia - Si
+* PYT French Polynesia - Si
+* REU Reunion - Si
+* SPM St Pierre Miquelon - Si
+* WLF Wallis and Futuna - Si
+
+###United Kingdom
+ * GBN Great Britain - Si
+ * CYM Cayman Islands - Si
+ * ENG England - Si
+ * NIR Northern Ireland - Si
+ * SCT Scotland - Si
+ * WLS Wales - Si
+
 ###Elsewhere
 * ALB Albania - ''Tim'' Si
 * AND Andorra - Si
@@ -95,20 +120,8 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 * ESP Spain - _Tim_ Si
 * EST Estonia - Si 
 * FIN Finland - Si 
-* FRA France
- * FRA France - Si
- * GLP Guadaloupe - Si
- * GUY Guyana - Si
- * MAF Saint Martin - Si
- * MTQ Martinique - Si
- * REU Reunion - Si
- * SPM St Pierre Miquelon - Si
-* GBR United Kingdom
- * CYM Cayman Islands - Si
- * ENG England - Si
- * NIR Northern Ireland - Si
- * SCT Scotland - Si
- * WLS Wales - Si
+ * FIN Finland - Si
+ * ALA Åland - Si
 * GEO Georgia - _Tim_ Si
 * GRC Greece - _Tim_ Si
 * HUN Hungary - _Tim_ Si
@@ -123,17 +136,18 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 * LTU Lithuania - Si 
 * LUX Luxembourg - Si 
 * LVA Latvia - Si 
+* MAR Morocco - Si
 * MDA Moldova - Si
 * **MEX** Mexico - _Si_
 * MKD Macedonia - _Tim_ Si
 * MNE Montenegro - _Tim_ Si
-* MOR Morocco - Si
 * MYS Malaysia - Si
 * NLD Netherlands
  * ABW Aruba - Si
  * NLD Netherlands - Si 
 * NOR Norway
  * NOR Norway - Si 
+* NZL New Zealand - Si
 * POL Poland - _Tim_ Si
 * PRT Portugal - _Tim_ Si
 * RKS Kosovo - _Tim_ Si
