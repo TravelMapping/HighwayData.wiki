@@ -1,5 +1,6 @@
 ## Who manages which region
-Bold regions are free, italics being who used to maintain them
+
+Note: **Bold** regions are free, _italics_ being who used to maintain them
 
 * [[USA|Who-manages-which-region#usa]]
 * [[Canada|Who-manages-which-region#canada]]
