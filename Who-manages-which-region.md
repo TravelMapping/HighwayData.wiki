@@ -119,7 +119,7 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 * DNK Denmark - _Tim_ Si
 * ESP Spain - _Tim_ Si
 * EST Estonia - Si 
-* FIN Finland - Si 
+* FIN Finland
  * FIN Finland - Si
  * ALA Åland - Si
 * GEO Georgia - _Tim_ Si
