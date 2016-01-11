@@ -1,5 +1,10 @@
 ## Who manages which region
 Bold regions are free, italics being who used to maintain them
+
+* [[USA|Who-manages-which-region#USA]]
+* [[Canada|Who-manages-which-region#Canada]]
+* [[Elsewhere|Who-manages-which-region#Elsewhere]]
+
 ###USA
 * AK Alaska - Oscar 
 * AL Alabama - Adam 
