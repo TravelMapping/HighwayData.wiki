@@ -160,6 +160,7 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 * SWE Sweden - _Tim_ Si
 * TJK Tajikistan - _Tim_ Si
 * TKM Turkmenistan - _Tim_ Si
+* TUN Tunisia - Si
 * TUR Turkey - _Tim_ Si
 * UKR Ukraine
  * CRM Crimea - Si
