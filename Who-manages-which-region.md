@@ -112,6 +112,7 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 * CHE Switzerland - Si
 * CHN China
  * HGK Hong Kong - Si
+ * TWN Taiwan - Si
 * **CUB** Cuba - _Tim (started but didn't make files)_
 * CYP Cyprus - _Tim_ Si
 * CZE Czechia - _Tim_ Si
@@ -128,11 +129,14 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 * HRV Croatia - _Tim_ Si
 * IMN Isle of Man - Si
 * IRL Ireland - Si
+* IRN Iran - Si
 * ITA Italy - _Tim_ Si
 * JAM Jamaica - _Tim_ Si
 * JEY Jersey - Si
 * KAZ Kazakhkstan - _Tim_ Si
 * KGZ Kyrgyzstan - _Tim_ Si
+* KOR Korea - Si
+* LKA Sri Lanka - Si
 * LTU Lithuania - Si 
 * LUX Luxembourg - Si 
 * LVA Latvia - Si 
@@ -148,6 +152,7 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 * NOR Norway
  * NOR Norway - Si 
 * NZL New Zealand - Si
+* PAK Pakistan - Si
 * POL Poland - _Tim_ Si
 * PRT Portugal - _Tim_ Si
 * RKS Kosovo - _Tim_ Si
