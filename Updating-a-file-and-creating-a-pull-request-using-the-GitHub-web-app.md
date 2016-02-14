@@ -4,7 +4,9 @@ To edit a .wpt file using the GitHub web app, first navigate to the folder conta
 
 From [TravelMapping](https://github.com/TravelMapping), select the HighwayData repository
 
-From [HighwayData](https://github.com/TravelMapping/HighwayData), select the hwy_data folder
+Navigate to your fork of the project by clicking "Fork" at the top right of the page and selecting your fork.
+
+From [HighwayData](https://github.com/TravelMapping/HighwayData) in your fork, select the hwy_data folder
 
 The [hwy_data folder](https://github.com/TravelMapping/HighwayData/tree/master/hwy_data) contains folders for each TM region. Select the region that includes the highway you wish to edit. If you generally only edit highways in one region, save the region's folder as a bookmark in your browser.
 
@@ -18,12 +20,10 @@ Please note that if a waypoint is in use, you must maintain it as a deprecated l
 
 _(link to "how to determine if a waypoint is in use" will go here)_
 
-Once you're finished making changes to the file, it's time to create a pull request. Click the green **Propose file change** button below the edit box.
+Once you're finished making changes to the file, it's time to commit the changes. Make sure that the "Commit directly to the master branch" radio button below the edit box is selected, then click the green **Commit changes** button. 
 
-This will take you to the "Comparing changes" screen. Note the drop-down menus at the top: **base fork:**, **base:**, **head fork:**, and **compare:**. Leave **base fork:** and **base:** alone. **head fork:** should have your username after the colon. Clicking on **compare:** will list several recent head branches, many of which will be named patch-##. The default will have a check mark next to it, and if you are only planning on submitting one file in this pull request, use the default. Otherwise, select the head branch you're currently working on, and the file will be added to that pull request.
+Once you have finished editing files, you can create a pull request. Navigate back to the Highway Data repository in your fork, and below the green "Create Pull Request" button you should see a statement regarding the changes you made: "This branch is XX commits ahead of TravelMapping: master". The XX should reflect the number of files you just edited. To the right of that statement are links to Pull Request and Compare. Click Compare to see a list of the files you edited. Click on each file name to see the edits you made. The old and new versions of each file appear side-by-side: on the left, the text you removed is highlighted in pink, and on the right, the text you added is in green.
 
-Below these drop-down menus, you will see two copies of the file you just edited side-by-side. On the left, the text you removed is highlighted in pink, and on the right, the text you added is in green.
-
-If everything looks right, hit the green **Create pull request** button. Name the pull request (or use the default if it's not ambiguous) and, optionally, add a comment. Hit **Create pull request** again and the pull request will be added. If the administrator approves it, your edited file(s) will be merged with the master.
+If everything looks right, navigate back to the Highway Data repository in your fork and hit the green **Create pull request** button. Name the pull request (or use the default if it's not ambiguous) and, optionally, add a comment. Hit **Create pull request** again and the pull request will be added. If the administrator approves it, your edited file(s) will be merged with the master.
 
 _(link to "when and how to add a line to the Updates list" will go here)_
