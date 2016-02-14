@@ -24,7 +24,7 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 * IL Illinois - Jeff 
 * IN Indiana - _Tim (admin)_ Si
 * KS Kansas - Eric (yakra) 
-* **KY** Kentucky - _Tim_
+* KY Kentucky - mapcat
 * **LA** Lousiana - _Tim (temp)_
 * MA Massachusetts - Jim 
 * **MD** Maryland - _Tim (admin)_ 
