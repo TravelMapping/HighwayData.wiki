@@ -153,6 +153,7 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
  * NOR Norway - Si 
 * NZL New Zealand - Si
 * PAK Pakistan - Si
+* PHL Philippines - Si
 * POL Poland - _Tim_ Si
 * PRT Portugal - _Tim_ Si
 * RKS Kosovo - _Tim_ Si
