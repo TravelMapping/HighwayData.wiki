@@ -128,6 +128,8 @@ Note: **Bold** regions are free, _italics_ being who used to maintain them
 * HUN Hungary - _Tim_ Si
 * HRV Croatia - _Tim_ Si
 * IMN Isle of Man - Si
+* IDN Indonesia - Si
+* IND India - Si
 * IRL Ireland - Si
 * IRN Iran - Si
 * ITA Italy - _Tim_ Si
