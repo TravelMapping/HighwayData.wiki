@@ -1,3 +1,7 @@
+## The list below is out-dated. Please refer to [our forum](http://tm.teresco.org/forum/index.php?topic=42.0).
+
+
+
 Note: **Bold** regions are free, _italics_ being who used to maintain them
 
 * [[USA|Who-manages-which-region#usa]]
